@@ -317,7 +317,7 @@
         }
 
         .hero__content {
-            text-align: ;
+            text-align:center ;
 
         }
 
@@ -364,7 +364,7 @@
             align-self: flex-end;
             font-size: 1.3rem;
         }
-        
+
     </style>
     <!DOCTYPE html>
     <html lang="en">
